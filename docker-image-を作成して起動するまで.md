@@ -7,7 +7,7 @@ $ docker build -t typescript-nuxtjs .
 ## docker image の起動
 
 ```bash
-$ docker run -d -p 3000:3000 typescript-nuxtjs
+$ docker run -d -p 3333:3333 typescript-nuxtjs
 ```
 ## docker process の CONTAINER ID を取得
 
